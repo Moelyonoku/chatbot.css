@@ -1,0 +1,47 @@
+/* ==== BUBBLE ==== */
+.jpa-launch {
+  position:fixed !important;
+  right:18px !important; bottom:18px !important;
+  z-index:2147483647 !important; pointer-events:auto !important;
+}
+.chat-wa-btn {
+  background:#25d366; border-radius:50%;
+  width:60px; height:60px; display:flex;
+  align-items:center; justify-content:center;
+  cursor:pointer; box-shadow:0 6px 20px rgba(0,0,0,.18);
+  pointer-events:auto !important;
+}
+.chat-wa-btn img {width:32px; height:32px;}
+
+/* ==== CHATBOX ==== */
+.jpa-wrap {
+  position:fixed !important;
+  right:18px !important; bottom:88px !important;
+  width:330px; max-width:92vw;
+  display:none; opacity:0; transform:translateY(20px);
+  transition:.3s ease; font-family:sans-serif;
+  z-index:2147483646 !important;
+}
+.jpa-wrap.active {display:block; opacity:1; transform:translateY(0);}
+.jpa-card {background:#fff; border-radius:12px; border:1px solid #eee;
+  box-shadow:0 6px 20px rgba(0,0,0,.18);
+  height:500px; max-height:88vh; display:flex; flex-direction:column;}
+.jpa-head {padding:8px 10px; display:flex; justify-content:space-between; align-items:center;
+  font-weight:bold; background:#6c63ff; color:#fff;}
+.jpa-body {flex:1; overflow:auto; padding:12px; font-size:14px; background:#fafafa;}
+.jpa-foot {padding:10px; border-top:1px solid #ddd; display:flex; gap:6px; background:#fff;}
+.jpa-input {flex:1; padding:6px; border:1px solid #ccc; border-radius:6px;}
+.jpa-send {padding:6px 12px; background:#6c63ff; color:#fff; border:0; border-radius:6px; cursor:pointer;}
+
+/* ==== BALLOONS ==== */
+.jpa-msg {margin-bottom:12px; display:flex; align-items:flex-end;}
+.jpa-msg.bot {flex-direction:row;} .jpa-msg.user {flex-direction:row-reverse;}
+.avatar {width:24px; height:24px; border-radius:50%; margin:0 6px;}
+.bubble {padding:10px 14px; border-radius:12px; max-width:240px; word-wrap:break-word;}
+.jpa-msg.user .bubble {background:#6c63ff; color:#fff; border-bottom-right-radius:2px;}
+.jpa-msg.bot .bubble {background:#f1f1f1; color:#333; border-bottom-left-radius:2px;}
+
+.quick-replies {display:flex; gap:6px; margin:6px 0; flex-wrap:wrap;}
+.quick-btn {background:#eee; border:1px solid #ccc; padding:6px 10px; border-radius:16px;
+ cursor:pointer; font-size:13px;}
+.quick-btn:hover {background:#6c63ff; color:#fff; border-color:#6c63ff;}
